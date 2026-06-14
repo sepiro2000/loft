@@ -1,0 +1,65 @@
+name: Loft
+options:
+  bundleIdPrefix: com.daangn.alden
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_HARDENED_RUNTIME: YES
+    DEAD_CODE_STRIPPING: YES
+    DEVELOPMENT_TEAM: CFYT3V5Z38
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "Apple Development"
+
+targets:
+  Loft:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Loft
+        excludes:
+          - "Info.plist"
+          - "Loft.entitlements"
+    info:
+      path: Loft/Info.plist
+      properties:
+        NSDesktopFolderUsageDescription: Loft needs access to your Desktop folder to scan its contents.
+        NSDocumentsFolderUsageDescription: Loft needs access to your Documents folder to scan its contents.
+        NSDownloadsFolderUsageDescription: Loft needs access to your Downloads folder to scan its contents.
+        NSRemovableVolumesUsageDescription: Loft needs access to removable volumes to scan their contents.
+        NSNetworkVolumesUsageDescription: Loft needs access to network volumes to scan their contents.
+    entitlements:
+      path: Loft/Loft.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.daangn.alden.Loft
+        PRODUCT_NAME: Loft
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Loft/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Loft/Loft.entitlements
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "Apple Development"
+        DEVELOPMENT_TEAM: CFYT3V5Z38
+        ENABLE_APP_SANDBOX: NO
+
+  LoftTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: LoftTests
+    dependencies:
+      - target: Loft
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.daangn.alden.LoftTests
+        GENERATE_INFOPLIST_FILE: YES
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Loft.app/Contents/MacOS/Loft"
