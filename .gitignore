@@ -6,6 +6,9 @@ xcuserdata/
 *.xcworkspace/xcuserdata/
 .swiftpm/
 
+# xcodegen-generated project — project.yml is the source of truth
+Loft.xcodeproj/
+
 # macOS
 .DS_Store
 
