@@ -2,6 +2,11 @@
 
 > 한 번에 하나씩, 잘 만든 개발자 도구를 모은 macOS 툴박스.
 
+![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-blue)
+![Swift](https://img.shields.io/badge/Swift-5.9-orange)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 [English →](README.md)
 
 Loft는 개발자가 자주 마주치는 작업들을 한 윈도우에 모듈로 모으는 네이티브 macOS 앱입니다. 각 모듈은 한 가지 워크플로우에 집중하고, 사이드바에 슬롯으로 들어가며, 독립적으로 출시됩니다.

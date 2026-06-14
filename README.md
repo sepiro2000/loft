@@ -2,6 +2,11 @@
 
 > A macOS developer toolbox — one focused module at a time.
 
+![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-blue)
+![Swift](https://img.shields.io/badge/Swift-5.9-orange)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 [한국어 →](README.ko.md)
 
 Loft is a native macOS app that hosts focused developer utilities under one window. Each module solves one workflow well, slots into the sidebar, and ships independently.
